@@ -9,8 +9,9 @@ ul,ol{padding-inline-start:22px;margin:0 0 12px}
 li{margin-bottom:6px}
 img{max-width:100%}
 a:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
-.skip{position:absolute;left:-9999px}
-.skip:focus{left:16px;top:8px;background:var(--card);padding:8px 12px;border-radius:8px}
+.skip{position:absolute;inset-inline-start:-9999px}
+.skip:focus{inset-inline-start:16px;top:8px;background:var(--card);padding:8px 12px;border-radius:8px}
+.lang{justify-content:flex-end}
 .hero{display:grid;gap:24px;align-items:center}
 .brand{display:flex;align-items:center;gap:12px;color:var(--muted)}
 .brand img{border-radius:13px;flex:none}

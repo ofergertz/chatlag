@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://ofergertz.github.io/chatlag/</loc></url>
-  <url><loc>https://ofergertz.github.io/chatlag/privacy/</loc></url>
-  <url><loc>https://ofergertz.github.io/chatlag/privacy/he/</loc></url>
-  <url><loc>https://ofergertz.github.io/chatlag/support/</loc></url>
-  <url><loc>https://ofergertz.github.io/chatlag/child-safety/</loc></url>
+  <url><loc>https://chatlag.app/</loc></url>
+  <url><loc>https://chatlag.app/he/</loc></url>
+  <url><loc>https://chatlag.app/privacy/</loc></url>
+  <url><loc>https://chatlag.app/privacy/he/</loc></url>
+  <url><loc>https://chatlag.app/support/</loc></url>
+  <url><loc>https://chatlag.app/child-safety/</loc></url>
 </urlset>

@@ -11,11 +11,12 @@
 
 ## Pages
 
-- [Home](https://ofergertz.github.io/chatlag/): what ChatLag is, how it works, and common questions
-- [Privacy policy](https://ofergertz.github.io/chatlag/privacy/): what leaves the phone, and to whom
-- [Privacy policy in Hebrew](https://ofergertz.github.io/chatlag/privacy/he/): the same policy in Hebrew
-- [Support](https://ofergertz.github.io/chatlag/support/): contact and tips
-- [Child safety standards](https://ofergertz.github.io/chatlag/child-safety/): protections for minors and how to report
+- [Home](https://chatlag.app/): what ChatLag is, how it works, and common questions
+- [Home in Hebrew](https://chatlag.app/he/): the same page in Hebrew
+- [Privacy policy](https://chatlag.app/privacy/): what leaves the phone, and to whom
+- [Privacy policy in Hebrew](https://chatlag.app/privacy/he/): the same policy in Hebrew
+- [Support](https://chatlag.app/support/): contact and tips
+- [Child safety standards](https://chatlag.app/child-safety/): protections for minors and how to report
 
 ## Download
 

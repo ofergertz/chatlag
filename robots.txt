@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ofergertz.github.io/chatlag/sitemap.xml
+Sitemap: https://chatlag.app/sitemap.xml
