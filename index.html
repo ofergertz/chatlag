@@ -1,4 +1,262 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ChatLag</title><link rel="stylesheet" href="style.css"></head>
-<body><main><h1>ChatLag</h1><p class="muted">Offline seat-to-seat chat and games for airplane passengers.</p>
-<div class="card"><p>Find the passengers around you, chat and play together, all with your phone in airplane mode. No account, no internet, nothing stored.</p>
-<nav><a href="privacy/">Privacy policy</a><a href="privacy/he/">מדיניות פרטיות</a><a href="support/">Support</a><a href="child-safety/">Child safety</a></nav></div></main></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ChatLag - offline chat and games for airplane passengers</title>
+<meta name="description" content="ChatLag is a free app for iPhone and Android. Chat and play games with passengers near you, in airplane mode, over Bluetooth. No internet, no account.">
+<!-- The site's base URL is written out here and in robots.txt, sitemap.xml and llms.txt. Replace all of them together. -->
+<link rel="canonical" href="https://ofergertz.github.io/chatlag/">
+<meta name="color-scheme" content="dark light">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ChatLag">
+<meta property="og:title" content="ChatLag - offline chat and games for airplane passengers">
+<meta property="og:description" content="ChatLag is a free app for iPhone and Android. Chat and play games with passengers near you, in airplane mode, over Bluetooth. No internet, no account.">
+<meta property="og:url" content="https://ofergertz.github.io/chatlag/">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://ofergertz.github.io/chatlag/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ChatLag: chat and play with passengers near you, in airplane mode">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ChatLag - offline chat and games for airplane passengers">
+<meta name="twitter:description" content="ChatLag is a free app for iPhone and Android. Chat and play games with passengers near you, in airplane mode, over Bluetooth. No internet, no account.">
+<meta name="twitter:image" content="https://ofergertz.github.io/chatlag/assets/og.jpg">
+<meta name="twitter:image:alt" content="ChatLag: chat and play with passengers near you, in airplane mode">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/icon-192.png">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="home.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "MobileApplication",
+   "@id": "https://ofergertz.github.io/chatlag/#app",
+   "name": "ChatLag",
+   "url": "https://ofergertz.github.io/chatlag/",
+   "description": "ChatLag is a free app for iPhone and Android that lets you chat and play games with passengers near you in airplane mode, over Bluetooth, with no internet and no account.",
+   "applicationCategory": "SocialNetworkingApplication",
+   "operatingSystem": "iOS 15 or later, Android",
+   "installUrl": [
+    "https://apps.apple.com/app/id6822038327",
+    "https://play.google.com/store/apps/details?id=com.ofergertz.chatlag"
+   ],
+   "sameAs": [
+    "https://apps.apple.com/app/id6822038327",
+    "https://play.google.com/store/apps/details?id=com.ofergertz.chatlag"
+   ],
+   "image": "https://ofergertz.github.io/chatlag/assets/icon-192.png",
+   "inLanguage": [
+    "en",
+    "he",
+    "fr",
+    "ru"
+   ],
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "publisher": {
+    "@id": "https://ofergertz.github.io/chatlag/#organization"
+   }
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://ofergertz.github.io/chatlag/#organization",
+   "name": "ChatLag",
+   "url": "https://ofergertz.github.io/chatlag/",
+   "logo": "https://ofergertz.github.io/chatlag/assets/icon-192.png",
+   "sameAs": [
+    "https://www.instagram.com/chatlag_app/",
+    "https://www.facebook.com/1448506911686351"
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://ofergertz.github.io/chatlag/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What if nobody else on my flight has ChatLag?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Then there is nobody to chat or play with in the app. ChatLag is new, so do not count on finding other passengers who have it. The best way is to plan ahead with someone who will sit near you: both of you download it before you board. You both need to be in the same age group, because adults and teens do not see each other."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can you chat with other passengers without Wi-Fi?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, with passengers near you who also have the app. ChatLag is a free app for iPhone and Android that sends messages from phone to phone over Bluetooth, so it works in airplane mode with no internet and no account."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does Bluetooth work in airplane mode?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. On iPhone and Android you can switch Bluetooth on while airplane mode stays on, and ChatLag works that way. Follow crew instructions about using your phone."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do both people need the app?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Each person needs ChatLag on their own phone. Download it before takeoff, because you may have no internet on board."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is ChatLag free?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. ChatLag is free on the App Store and on Google Play. Its card games are for fun only: no money, no purchases, no prizes."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What games can you play with other passengers in airplane mode?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "With ChatLag you can play chess, checkers, backgammon, reversi, four in a row, dominoes, snakes and ladders, tic-tac-toe and card games, including Yaniv, with passengers near you who have the app."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do you need an account to use ChatLag?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. ChatLag asks for no account, email or phone number, and it collects and tracks nothing. Chats between two phones are end-to-end encrypted, and chats, names and games are gone when you close the app."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which phones and languages does ChatLag support?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "ChatLag runs on iPhone with iOS 15 or later and on Android. It is available in English, Hebrew, French and Russian."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<main id="content">
+
+<header class="hero">
+<div>
+<div class="brand"><img src="assets/icon-192.png" width="56" height="56" alt=""><span>Flying together, not sitting together?</span></div>
+<h1>ChatLag: offline chat and games for your flight</h1>
+<p class="lead">ChatLag is a free app for iPhone and Android that lets you chat and play games with passengers near you in airplane mode, over Bluetooth, with no internet and no account.</p>
+<div class="badges">
+<a href="https://apps.apple.com/app/id6822038327"><img src="assets/app-store.svg" width="120" height="40" alt="Download on the App Store"></a>
+<a href="https://play.google.com/store/apps/details?id=com.ofergertz.chatlag"><img src="assets/google-play.png" width="155" height="60" alt="Get it on Google Play"></a>
+</div>
+<p class="note"><strong>Download it before takeoff.</strong> Flying with someone? Both of you need the app, and you need to sit near each other.</p>
+<p class="muted">Free on both stores. iPhone needs iOS 15 or later.</p>
+</div>
+<figure class="example">
+<img class="shot" src="assets/lobby.webp" width="720" height="720" alt="ChatLag radar screen showing nearby passengers">
+<figcaption class="muted">Example screen. You see people near you, in your age group, who have ChatLag open.</figcaption>
+</figure>
+</header>
+
+<section aria-labelledby="how">
+<h2 id="how">How it works</h2>
+<p>Before you board, download ChatLag on both phones. Try it together at the gate: turn on airplane mode, switch Bluetooth on, and open the app on both.</p>
+<ol class="steps">
+<li class="card"><h3>Turn on Bluetooth</h3><p>Switch Bluetooth on while your phone is in airplane mode. Follow crew instructions.</p></li>
+<li class="card"><h3>Pick a name and your age group</h3><p>Open ChatLag and choose them. Adding your seat is optional. No account, no email, no phone number.</p></li>
+<li class="card"><h3>Chat or play</h3><p>Nearby passengers in your age group who have ChatLag open show up in the lobby. Chat one-on-one or in a group, or start a game.</p></li>
+</ol>
+<figure class="example">
+<img class="shot chat" src="assets/chat.webp" width="720" height="454" loading="lazy" decoding="async" alt="ChatLag group chat between passengers, with messages about a card game starting in row 30">
+<figcaption class="muted">Example chat. Names and messages are made up.</figcaption>
+</figure>
+</section>
+
+<section aria-labelledby="games">
+<h2 id="games">Games</h2>
+<p>Start a game with a passenger near you:</p>
+<ul class="games">
+<li>Chess</li>
+<li>Checkers</li>
+<li>Backgammon</li>
+<li>Reversi</li>
+<li>Four in a row</li>
+<li>Dominoes</li>
+<li>Snakes and ladders</li>
+<li>Tic-tac-toe</li>
+<li>Card games, including Yaniv</li>
+</ul>
+<p>Card games are for fun only: no money, no purchases, no prizes.</p>
+</section>
+
+<section aria-labelledby="who">
+<h2 id="who">Who it's for</h2>
+<ul>
+<li>You are flying with someone, your seats are not together but near each other, and you want to chat or play without internet.</li>
+<li>You want a game of chess, backgammon or dominoes with someone nearby.</li>
+<li>You want to say hello to passengers near you who have ChatLag too.</li>
+<li>You would rather not create an account or share a phone number to say hello.</li>
+</ul>
+</section>
+
+<section aria-labelledby="private">
+<h2 id="private">Private by design</h2>
+<ul>
+<li>No account, no email, no phone number.</li>
+<li>Messages travel from phone to phone over Bluetooth. Chats between two phones are end-to-end encrypted.</li>
+<li>Chats, names and games live in memory and are gone when you close the app.</li>
+<li>We collect nothing and track nothing. We have no server.</li>
+</ul>
+<p><a href="privacy/">Read the privacy policy</a></p>
+</section>
+
+<section aria-labelledby="safety">
+<h2 id="safety">Safety</h2>
+<ul>
+<li>In a one-on-one chat you can block, mute or report the other person. In a group you can report anyone.</li>
+<li>Reporting blocks that person at once. ChatLag does not send us the report. To tell us, email us through the <a href="support/">Support page</a>.</li>
+<li>Adults and teens are kept in separate rooms.</li>
+<li>Teens' chats are screened on the phone for the patterns of grooming.</li>
+<li>No filter catches everything, so a teenager's private chat opens only with someone they have met in person.</li>
+</ul>
+<p><a href="child-safety/">Read the child safety standards</a></p>
+</section>
+
+<section aria-labelledby="faq">
+<h2 id="faq">Questions and answers</h2>
+<div class="qa"><h3>What if nobody else on my flight has ChatLag?</h3><p>Then there is nobody to chat or play with in the app. ChatLag is new, so do not count on finding other passengers who have it. The best way is to plan ahead with someone who will sit near you: both of you download it before you board. You both need to be in the same age group, because adults and teens do not see each other.</p></div>
+<div class="qa"><h3>Can you chat with other passengers without Wi-Fi?</h3><p>Yes, with passengers near you who also have the app. ChatLag is a free app for iPhone and Android that sends messages from phone to phone over Bluetooth, so it works in airplane mode with no internet and no account.</p></div>
+<div class="qa"><h3>Does Bluetooth work in airplane mode?</h3><p>Yes. On iPhone and Android you can switch Bluetooth on while airplane mode stays on, and ChatLag works that way. Follow crew instructions about using your phone.</p></div>
+<div class="qa"><h3>Do both people need the app?</h3><p>Yes. Each person needs ChatLag on their own phone. Download it before takeoff, because you may have no internet on board.</p></div>
+<div class="qa"><h3>Is ChatLag free?</h3><p>Yes. ChatLag is free on the App Store and on Google Play. Its card games are for fun only: no money, no purchases, no prizes.</p></div>
+<div class="qa"><h3>What games can you play with other passengers in airplane mode?</h3><p>With ChatLag you can play chess, checkers, backgammon, reversi, four in a row, dominoes, snakes and ladders, tic-tac-toe and card games, including Yaniv, with passengers near you who have the app.</p></div>
+<div class="qa"><h3>Do you need an account to use ChatLag?</h3><p>No. ChatLag asks for no account, email or phone number, and it collects and tracks nothing. Chats between two phones are end-to-end encrypted, and chats, names and games are gone when you close the app.</p></div>
+<div class="qa"><h3>Which phones and languages does ChatLag support?</h3><p>ChatLag runs on iPhone with iOS 15 or later and on Android. It is available in English, Hebrew, French and Russian.</p></div>
+</section>
+
+<section class="card get" aria-labelledby="get">
+<h2 id="get">Get ChatLag before you fly</h2>
+<p>Download it now, while you have internet. Then send this page to the person you are flying with.</p>
+<p><a href="https://apps.apple.com/app/id6822038327">Download ChatLag from the App Store</a> or <a href="https://play.google.com/store/apps/details?id=com.ofergertz.chatlag">get it on Google Play</a>.</p>
+</section>
+
+<footer>
+<nav aria-label="Legal and support"><a href="privacy/">Privacy policy</a><a href="privacy/he/" lang="he" hreflang="he" dir="rtl">מדיניות פרטיות</a><a href="support/">Support</a><a href="child-safety/">Child safety</a></nav>
+<p class="muted">© 2026 ChatLag. All rights reserved.</p>
+<p class="muted">Apple, the Apple logo and iPhone are trademarks of Apple Inc. App Store is a service mark of Apple Inc. Google Play, the Google Play logo and Android are trademarks of Google LLC. IOS is a trademark or registered trademark of Cisco in the U.S. and other countries and is used under license.</p>
+</footer>
+</main>
+</body>
+</html>
