@@ -12,10 +12,13 @@
 ## Pages
 
 - [Home](https://chatlag.app/): what ChatLag is, how it works, and common questions
+- [Home in Hebrew](https://chatlag.app/he/): the same page in Hebrew
 - [Privacy policy](https://chatlag.app/privacy/): what leaves the phone, and to whom
 - [Privacy policy in Hebrew](https://chatlag.app/privacy/he/): the same policy in Hebrew
 - [Support](https://chatlag.app/support/): contact and tips
+- [Support in Hebrew](https://chatlag.app/support/he/): the same page in Hebrew
 - [Child safety standards](https://chatlag.app/child-safety/): protections for minors and how to report
+- [Child safety standards in Hebrew](https://chatlag.app/child-safety/he/): the same page in Hebrew
 
 ## Download
 

@@ -1,5 +1,4 @@
 /* Home page only. Colors and base type come from style.css, which the other pages share. */
-@media (prefers-color-scheme: light){:root:not([data-theme="dark"]){--amber:#8a5208}}
 main{max-width:960px;padding-top:24px}
 h1{font-size:clamp(28px,6vw,42px);line-height:1.15;margin:16px 0 12px;text-wrap:balance}
 h2{font-size:24px;margin:48px 0 12px}
@@ -9,8 +8,9 @@ ul,ol{padding-inline-start:22px;margin:0 0 12px}
 li{margin-bottom:6px}
 img{max-width:100%}
 a:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
-.skip{position:absolute;left:-9999px}
-.skip:focus{left:16px;top:8px;background:var(--card);padding:8px 12px;border-radius:8px}
+.skip{position:absolute;inset-inline-start:-9999px}
+.skip:focus{inset-inline-start:16px;top:8px;background:var(--card);padding:8px 12px;border-radius:8px}
+.lang{justify-content:flex-end}
 .hero{display:grid;gap:24px;align-items:center}
 .brand{display:flex;align-items:center;gap:12px;color:var(--muted)}
 .brand img{border-radius:13px;flex:none}
@@ -19,6 +19,10 @@ a:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
 .badges a{display:block;line-height:0;border-radius:8px}
 .badges a:first-child img{width:auto;height:40px}
 .badges img{width:auto;height:60px}
+.stores{gap:12px;margin:8px 0 16px}
+.badges a.store{display:flex;flex:1 1 200px;align-items:center;justify-content:center;min-height:48px;padding:8px 16px;line-height:1.4;font-weight:600;text-align:center;background:var(--card);border:2px solid var(--amber)}
+.get-link{margin:0}
+.get-link a{display:inline-block;padding:12px 0}
 .note{font-size:18px}
 .shot{display:block;width:100%;max-width:360px;height:auto;margin:0 auto;border-radius:18px;background:#0a1020;border:1px solid rgba(127,127,127,.35)}
 .chat{margin-top:20px;max-width:480px}
