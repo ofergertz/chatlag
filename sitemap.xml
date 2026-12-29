@@ -2,6 +2,12 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://chatlag.app/</loc></url>
   <url><loc>https://chatlag.app/he/</loc></url>
+  <url><loc>https://chatlag.app/ru/</loc></url>
+  <url><loc>https://chatlag.app/chat-on-a-plane/</loc></url>
+  <url><loc>https://chatlag.app/chat-on-a-plane/he/</loc></url>
+  <url><loc>https://chatlag.app/chat-on-a-plane/ru/</loc></url>
+  <url><loc>https://chatlag.app/games-for-two-on-a-plane/</loc></url>
+  <url><loc>https://chatlag.app/games-for-two-on-a-plane/he/</loc></url>
   <url><loc>https://chatlag.app/facts/</loc></url>
   <url><loc>https://chatlag.app/facts/he/</loc></url>
   <url><loc>https://chatlag.app/privacy/</loc></url>

@@ -6,6 +6,7 @@ h3{font-size:17px;line-height:1.35;margin:0 0 4px}
 p{margin:0 0 12px}
 ul,ol{padding-inline-start:22px;margin:0 0 12px}
 li{margin-bottom:6px}
+table{margin-bottom:16px}
 img{max-width:100%}
 a:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
 .skip{position:absolute;inset-inline-start:-9999px}

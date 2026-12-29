@@ -13,6 +13,9 @@
 
 - [Home](https://chatlag.app/): what ChatLag is, how it works, and common questions
 - [Home in Hebrew](https://chatlag.app/he/): the same page in Hebrew
+- [Home in Russian](https://chatlag.app/ru/): the same page in Russian
+- [How to message someone on the same plane without Wi-Fi](https://chatlag.app/chat-on-a-plane/): what works in airplane mode, what does not, and what to set up before boarding (also in [Hebrew](https://chatlag.app/chat-on-a-plane/he/) and [Russian](https://chatlag.app/chat-on-a-plane/ru/))
+- [Games for two on a plane without Wi-Fi](https://chatlag.app/games-for-two-on-a-plane/): on two phones over Bluetooth, or with pen and paper (also in [Hebrew](https://chatlag.app/games-for-two-on-a-plane/he/))
 - [Fun facts about flying](https://chatlag.app/facts/): short, checked facts about flights and airplanes, each with its source
 - [Fun facts about flying in Hebrew](https://chatlag.app/facts/he/): the same facts in Hebrew
 - [Privacy policy](https://chatlag.app/privacy/): what leaves the phone, and to whom
